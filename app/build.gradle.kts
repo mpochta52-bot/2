@@ -56,13 +56,13 @@ dependencies {
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.glance:glance-material3:1.1.1")
 }
-```[span_6](start_span)[span_6](end_span)
+[span_6](start_span)[span_6](end_span)
 
 ---
 
 ### 5. `.github/workflows/build-apk.yml`
 
-```yaml
+yaml
 name: Build Debug APK
 
 on:
@@ -97,4 +97,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: twelve-watch-tracker-debug-apk
-          path: "app/build/outputs/apk/debug"/*.apk
+          
