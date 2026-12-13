@@ -97,4 +97,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: twelve-watch-tracker-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: "app/build/outputs/apk/debug"/*.apk
