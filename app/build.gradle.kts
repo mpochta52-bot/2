@@ -56,7 +56,6 @@ dependencies {
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.glance:glance-material3:1.1.1")
 }
-[span_6](start_span)[span_6](end_span)
 
 ---
 
