@@ -28,7 +28,7 @@ jobs:
       - name: Build debug APK
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
-          gradle assembleDebug --stacktrace --warning-mode all
+          gradle assembleDebug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
