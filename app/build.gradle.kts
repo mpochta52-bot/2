@@ -57,9 +57,8 @@ dependencies {
     implementation("androidx.glance:glance-material3:1.1.1")
 }
 
----
 
-### 5. `.github/workflows/build-apk.yml`
+ `.github/workflows/build-apk.yml`
 
 yaml
 name: Build Debug APK
